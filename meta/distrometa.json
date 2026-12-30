@@ -1,5 +1,5 @@
 {
-  "$schema": "file:///work/c2-1798612382126/root/schemas/DistroMetaSchema.schema.json",
+  "$schema": "file:///work/c2-1798614345322/root/schemas/DistroMetaSchema.schema.json",
   "meta": {
     "rss": "https://raw.githubusercontent.com/mchdistro/test445667/main/news.xml"
   }
